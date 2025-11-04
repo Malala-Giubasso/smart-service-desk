@@ -1,0 +1,347 @@
+<!-- Chosen Palette: New Palette --><!-- Primary: #4242D5 (Vibrant Blue) --><!-- Secondary: #77DEA2 (Light Green) --><!-- Secondary: #FFFFFF (White) --><!-- Secondary: #000000 (Black) --><!-- Secondary: #D0D8FF (Very Light Blue) --><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Interactiva SMART Service Desk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+    </style>
+</head>
+<body class="bg-[#D0D8FF] text-[#000000] font-sans min-h-screen pt-16">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#4242D5',
+                        'light-green': '#77DEA2',
+                        'white-bg': '#FFFFFF',
+                        'black-text': '#000000',
+                        'light-blue-bg': '#D0D8FF',
+                        'shadow-color': 'rgba(0, 0, 0, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <nav id="navbar" class="fixed top-0 left-0 right-0 bg-primary-blue shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-white-bg">Comunicación Efectiva</span>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#impacto" class="text-white-bg hover:bg-white-bg/20 px-3 py-2 rounded-md text-sm font-medium flex items-center">Impacto</a>
+                    <a href="#empatia" class="text-white-bg hover:bg-white-bg/20 px-3 py-2 rounded-md text-sm font-medium flex items-center">Técnicas</a>
+                    <a href="#escucha" class="text-white-bg hover:bg-white-bg/20 px-3 py-2 rounded-md text-sm font-medium flex items-center">Escucha Activa</a>
+                    <a href="#calma" class="text-white-bg hover:bg-white-bg/20 px-3 py-2 rounded-md text-sm font-medium flex items-center">Calma</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- INTRODUCCIÓN Y DIAGNÓSTICO --><section id="impacto" class="mb-12 pt-4">
+            <h1 class="text-4xl font-extrabold text-primary-blue mb-4">El Poder de la Palabra: Transformando la Experiencia del Service Desk</h1>
+            <p class="text-lg text-black-text mb-8">Esta guía interactiva resume las claves para pasar de generar "incomodidad" a construir confianza y satisfacción en cada interacción. Nuestra meta no es solo arreglar problemas, sino arreglar la experiencia del usuario.</p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <div class="md:col-span-2 bg-white-bg rounded-xl shadow-lg p-6 flex flex-col items-center justify-center">
+                    <h2 class="text-xl font-semibold text-black-text mb-4">El Impacto Crucial de la Comunicación</h2>
+                    <div class="chart-container mb-4">
+                        <canvas id="satisfactionChart"></canvas>
+                    </div>
+                    <p class="text-sm text-center text-gray-600">La habilidad técnica es solo una parte. El 70% de si un usuario se va satisfecho depende directamente de la calidad de nuestra comunicación.</p>
+                </div>
+
+                <div class="bg-light-green rounded-xl shadow-lg p-6 flex flex-col items-center justify-center text-center">
+                    <div class="text-7xl font-bold text-primary-blue leading-none">70%</div>
+                    <p class="text-xl font-semibold mt-2 text-black-text">de la satisfacción</p>
+                    <p class="text-md text-black-text mt-2">Depende de CÓMO comunicamos la solución.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- MÓDULO 2: ACTITUD Y EMPATÍA --><section id="empatia" class="mb-12 pt-4">
+            <h2 class="text-3xl font-extrabold text-primary-blue mb-6 border-b-2 border-primary-blue/30 pb-2">1. Actitud, Amabilidad y Empatía</h2>
+            <p class="text-lg text-black-text mb-6">El primer contacto define la experiencia. Debemos validar el sentimiento del usuario y tomar el control de la situación de manera positiva.</p>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="bg-white-bg rounded-xl shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-black-text mb-3 flex items-center">
+                        <span class="mr-2 text-2xl">😊</span> Técnica 1: Contacto Humano
+                    </h3>
+                    <ul class="list-none space-y-3">
+                        <li class="p-3 bg-light-blue-bg rounded-lg border-l-4 border-primary-blue/50">
+                            <strong class="text-primary-blue">En Persona:</strong> Sonrisa y contacto visual al saludar.
+                        </li>
+                        <li class="p-3 bg-light-blue-bg rounded-lg border-l-4 border-primary-blue/50">
+                            <strong class="text-primary-blue">Remoto:</strong> Usar el nombre del usuario y lenguaje positivo ("Con gusto le ayudo").
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white-bg rounded-xl shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-black-text mb-3 flex items-center">
+                        <span class="mr-2 text-2xl">🤝</span> Técnica 2: Empatía Inmediata (Validación)
+                    </h3>
+                    <p class="mb-4">Evitar el inicio seco ("Dígame su problema"). Usar frases de validación:</p>
+                    <div class="p-4 bg-light-blue-bg rounded-lg border-2 border-primary-blue/50 italic text-black-text">
+                        <strong class="font-semibold">Mejor:</strong> "Entiendo que esto debe ser frustrante. Gracias por contactarnos, estoy aquí para ayudarle a solucionarlo."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 3: COMPARACIÓN DE ESCENARIOS (INTERACTIVO) --><section id="escucha" class="mb-12 pt-4">
+            <h2 class="text-3xl font-extrabold text-primary-blue mb-6 border-b-2 border-primary-blue/30 pb-2">2. Escucha Activa y Claridad Técnica</h2>
+            <p class="text-lg text-black-text mb-6">La calidad de nuestra respuesta depende de la calidad de nuestra escucha. Analiza cómo transformar el diálogo en cada escenario.</p>
+
+            <div class="bg-white-bg rounded-xl shadow-lg p-6">
+                <div id="scenario-tabs" class="flex flex-wrap border-b border-gray-200 mb-6">
+                    <button data-scenario="simple" class="tab-button py-2 px-4 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-primary-blue focus:outline-none transition-colors duration-150 mr-2 active-tab">Problema Simple</button>
+                    <button data-scenario="caido" class="tab-button py-2 px-4 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-primary-blue focus:outline-none transition-colors duration-150 mr-2">Sistema Caído</button>
+                    <button data-scenario="alcance" class="tab-button py-2 px-4 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-primary-blue focus:outline-none transition-colors duration-150">Petición Fuera de Alcance</button>
+                </div>
+
+                <div id="scenario-content" class="grid md:grid-cols-2 gap-6">
+                    <div class="p-4 rounded-lg border-2 border-red-400 bg-red-50/70">
+                        <strong class="block text-red-600 mb-2 text-lg">Mala Comunicación (Juzgando)</strong>
+                        <p id="mala-comunicacion">Cargando...</p>
+                    </div>
+                    <div class="p-4 rounded-lg border-2 border-green-500 bg-green-50/70">
+                        <strong class="block text-green-700 mb-2 text-lg">Buena Comunicación (Proactiva)</strong>
+                        <p id="buena-comunicacion">Cargando...</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-black-text mt-10 mb-4">Escucha Activa: La Regla de 3</h3>
+            <div id="regla-3-container" class="grid md:grid-cols-3 gap-4">
+                <div data-regla="1" class="regla-card p-4 bg-light-blue-bg rounded-lg shadow cursor-pointer hover:shadow-md transition-shadow border-l-4 border-primary-blue/50">
+                    <div class="text-xl font-bold text-primary-blue">1. Entender</div>
+                    <p class="text-sm text-black-text mt-1">Escuchar para entender, no para responder.</p>
+                </div>
+                <div data-regla="2" class="regla-card p-4 bg-light-blue-bg rounded-lg shadow cursor-pointer hover:shadow-md transition-shadow border-l-4 border-primary-blue/50">
+                    <div class="text-xl font-bold text-primary-blue">2. Parafrasear</div>
+                    <p class="text-sm text-black-text mt-1">Resumir la situación para confirmar. ¡Clave para alinearse!</p>
+                </div>
+                <div data-regla="3" class="regla-card p-4 bg-light-blue-bg rounded-lg shadow cursor-pointer hover:shadow-md transition-shadow border-l-4 border-primary-blue/50">
+                    <div class="text-xl font-bold text-primary-blue">3. Preguntas Abiertas</div>
+                    <p class="text-sm text-black-text mt-1">Usar "¿Qué pasó ANTES..." o "¿Cómo le afecta...?"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 4: MANEJO DE ESTRÉS --><section id="calma" class="mb-12 pt-4">
+            <h2 class="text-3xl font-extrabold text-primary-blue mb-6 border-b-2 border-primary-blue/30 pb-2">3. Manejo de la Calma</h2>
+            <p class="text-lg text-black-text mb-6">El estrés del usuario no es personal. Aplicar la calma bajo presión nos permite mantener el foco en la solución técnica.</p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="md:col-span-2 bg-white-bg rounded-xl shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-black-text mb-4 flex items-center"><span class="mr-2 text-2xl">🧘</span> Los 3 Segundos de Oro</h3>
+                    <div class="flex flex-col sm:flex-row items-center justify-around mt-6">
+                        <div class="text-center p-4 bg-light-blue-bg rounded-lg shadow-sm border border-primary-blue/50 w-full sm:w-auto">
+                            <div class="text-4xl font-bold text-primary-blue">Pausa</div>
+                            <p class="text-sm text-black-text mt-1">Detente al escuchar con atención.</p>
+                        </div>
+                        <div class="text-4xl font-light text-gray-400 hidden sm:block">➔</div>
+                        <div class="text-center p-4 bg-light-blue-bg rounded-lg shadow-sm border border-primary-blue/50 w-full sm:w-auto mt-4 sm:mt-0">
+                            <div class="text-4xl font-bold text-primary-blue">Respiro</div>
+                            <p class="text-sm text-black-text mt-1">Inhala (4s) / Exhala (6s).</p>
+                        </div>
+                        <div class="text-4xl font-light text-gray-400 hidden sm:block">➔</div>
+                        <div class="text-center p-4 bg-light-blue-bg rounded-lg shadow-sm border border-primary-blue/50 w-full sm:w-auto mt-4 sm:mt-0">
+                            <div class="text-4xl font-bold text-primary-blue">Control</div>
+                            <p class="text-sm text-black-text mt-1">Responde con tono tranquilo y bajo.</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 text-center">Recuerda: El tono calma el tono. Baja tu volumen para desescalar.</p>
+                </div>
+
+                <div class="bg-light-green rounded-xl shadow-lg p-6 flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-black-text mb-3">Compromisos SMART</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-2 text-primary-blue">✓</span>
+                            <p>Usar Parafraseo en al menos 5 interacciones diarias.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-2 text-primary-blue">✓</span>
+                            <p>Al cerrar un ticket: "Para terminar, solo quiero confirmar si todo quedó claro o si desea que le explique algún paso más"</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center bg-primary-blue p-6 rounded-xl shadow-xl">
+                <blockquote class="text-2xl font-semibold italic text-white-bg">
+                    "Una comunicación deficiente puede anular una solución técnica perfecta. <span class="text-light-green">¡Vamos a cambiar eso!</span>."
+                </blockquote>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black-text text-white-bg text-center p-4 text-sm mt-10">
+        Guía de Comunicación Service Desk SMART. 2025
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            const data = {
+                escenarios: {
+                    simple: {
+                        mala: "\"Es la tercera vez que llama por eso. Solo tiene que darle clic.\"",
+                        buena: "\"¡Claro! Es una duda común. Déjeme mostrarle el proceso, y si gusta, le enviamos una guía rápida.\""
+                    },
+                    caido: {
+                        mala: "\"Hay mucha gente, tiene que esperar. Ya está reportado.\"",
+                        buena: "\"Entiendo su urgencia, el sistema tiene una intermitencia que afecta a varios. Estamos con prioridad máxima en esto. Le avisaremos en [tiempo estimado] si tenemos una actualización.\""
+                    },
+                    alcance: {
+                        mala: "\"Eso no me toca a mí, pregunta a Recursos Humanos.\"",
+                        buena: "\"Hola María, esa solicitud corresponde al área de Recursos Humanos. Permítame que le envíe por correo el contacto directo y los pasos que debe seguir para agilizar su requerimiento.\""
+                    }
+                }
+            };
+
+            const chartColors = ['#4242D5', '#D0D8FF']; // Primary Blue and Light Blue for the chart
+
+            function wrapLabel(label) {
+                if (label.length <= 16) return label;
+                
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+
+                words.forEach(word => {
+                    if (currentLine.length + word.length + 1 > 16 && currentLine.length > 0) {
+                        lines.push(currentLine.trim());
+                        currentLine = word + ' ';
+                    } else {
+                        currentLine += word + ' ';
+                    }
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            }
+            
+            const labels = ['Comunicación (70%)', 'Solución Técnica (30%)'];
+            const wrappedLabels = labels.map(wrapLabel);
+            const ctx = document.getElementById('satisfactionChart').getContext('2d');
+            
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: wrappedLabels,
+                    datasets: [{
+                        data: [70, 30],
+                        backgroundColor: chartColors,
+                        hoverBackgroundColor: ['#2e2eab', '#b0c0fa'], // Darker shades for hover
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#000000' // Black text for legend
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) {
+                                        return label.join(' ');
+                                    } else {
+                                        return label;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            function updateScenario(scenarioKey) {
+                document.getElementById('mala-comunicacion').textContent = data.escenarios[scenarioKey].mala;
+                document.getElementById('buena-comunicacion').textContent = data.escenarios[scenarioKey].buena;
+
+                document.querySelectorAll('.tab-button').forEach(btn => {
+                    btn.classList.remove('active-tab', 'border-primary-blue', 'text-primary-blue');
+                    btn.classList.add('border-transparent', 'text-gray-500');
+                });
+
+                const activeBtn = document.querySelector(`.tab-button[data-scenario="${scenarioKey}"]`);
+                activeBtn.classList.add('active-tab', 'border-primary-blue', 'text-primary-blue');
+                activeBtn.classList.remove('border-transparent', 'text-gray-500');
+            }
+
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.addEventListener('click', function() {
+                    updateScenario(this.dataset.scenario);
+                });
+            });
+
+            updateScenario('simple'); // Initialize with the first scenario
+
+            document.querySelectorAll('.regla-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    const selectedRegla = this.dataset.regla;
+                    const fullDescriptions = {
+                        '1': 'Dejar que el usuario termine su idea sin interrumpir, incluso si ya sabemos la solución.',
+                        '2': 'Antes de actuar, resumir y confirmar. Ej: \"Entonces, si le entendí bien, ¿es correcto?\"',
+                        '3': 'Preguntas que buscan contexto o impacto. Ej: \"¿Qué pasó ANTES de que ocurriera el error?\"'
+                    };
+
+                    const currentDescriptionElement = this.querySelector('p');
+                    
+                    document.querySelectorAll('.regla-card').forEach(c => {
+                        c.classList.remove('bg-white-bg', 'shadow-lg');
+                        c.classList.add('bg-light-blue-bg', 'shadow');
+                        if (c !== this) {
+                            c.querySelector('p').textContent = c.dataset.regla === '1' ? 'Escuchar para entender, no para responder.' : 
+                                c.dataset.regla === '2' ? 'Resumir la situación para confirmar. ¡Clave para alinearse!' :
+                                'Usar "¿Qué pasó ANTES..." o "¿Cómo le afecta...?"';
+                        }
+                    });
+
+                    this.classList.add('bg-white-bg', 'shadow-lg');
+                    this.classList.remove('bg-light-blue-bg', 'shadow');
+                    currentDescriptionElement.textContent = fullDescriptions[selectedRegla];
+                });
+            });
+        });
+
+        window.addEventListener('load', function() {
+            document.querySelector('.tab-button[data-scenario="simple"]').click(); // Ensure initial tab state is correct
+        });
+    </script>
+</body>
+</html>
